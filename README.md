@@ -2,6 +2,10 @@
 
 A traffic light with a two-digit countdown, written in C for the ATmega32A and simulated in Proteus.
 
+## Overview Diagram
+
+![AVR Traffic Light overview diagram](docs/overview.png)
+
 ## Sequence
 
 Green (30 s), yellow (10 s), red (30 s), then repeat.
